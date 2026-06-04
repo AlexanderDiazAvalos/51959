@@ -19,7 +19,7 @@
 function analizarcron(){
 // Intento leer la entrada desde el archivo input_cron
     try {
-        const input = fs.readFileSync('input_cron5.txt', 'utf-8').trim();   //para hacer la prueba cambiamos el input del 1 al 4 (1 y 2 correctos, 3 y 4 con errores)
+        const input = fs.readFileSync('input_cron1.txt', 'utf-8').trim();   //para hacer la prueba cambiamos el input del 1 al 4 (1 y 2 correctos, 3 y 4 con errores)
         console.log('Contenido:', input);
 
         let chars = CharStreams.fromString(input);
