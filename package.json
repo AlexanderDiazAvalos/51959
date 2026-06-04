@@ -1,0 +1,21 @@
+{
+  "name": "cron-parser-project",
+  "version": "1.0.0",
+  "description": "Analizador sintáctico y traductor de expresiones Cron usando ANTLR4",
+  "type": "module",
+  "main": "cron_runner.js",
+  "scripts": {
+    "start": "node cron_runner.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "antlr4",
+    "cron",
+    "parser"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "antlr4": "^4.13.2"
+  }
+}
